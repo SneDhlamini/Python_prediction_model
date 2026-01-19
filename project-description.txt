@@ -1,0 +1,20 @@
+Hijacked Buildings Prediction Model
+
+Introduction:
+Johannesburg has been experiencing rising numbers of hijacked buildings, particularly in the inner city.
+According to city officials, over 500 buildings have been seized by property hijacking syndicates, escalating turf wars and endangering residents.
+The Usindiso building fire in August 2023, which claimed 76 lives, highlighted the dangers of unsafe, hijacked housing and prompted a commission of 
+inquiry into the root causes.
+Migration pressures, housing shortages, and budget constraints have further fueled the hijacking crisis.
+Against this backdrop, the objective of this project is to build a supervised machine learning model that predicts the likelihood of a building being 
+hijacked in Johannesburg. By integrating property-level attributes, crime statistics, socioeconomic signals, and hijacking labels, the model aims to 
+generate risk scores that can inform urban safety strategies and proactive interventions.
+This model uses a simulated dataset.
+
+
+Conclusion:
+Using this simulated dataset, the hijacked buildings project demonstrated the full data science workflow from raw CSVs to model evaluation.
+The analysis showed that property-level features such as location (latitude/longitude), building age, and property value were the strongest predictors of 
+hijacking risk, while macro crime and census aggregates added little due to their lack of spatial detail. The RandomForest model achieved a ROC-AUC of ~0.48,
+highlighting the limitations of the dataset but also underscoring the importance of spatially linked and balanced data. Overall, the project served as a 
+proof of concept, showing how integrated datasets and engineered features can be used to build reproducible pipelines for urban risk prediction in Johannesburg.
